@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Hanken Grotesk', sans-serif;
+}
+
+
+.container {
+  background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  width: 100%;
+  height: 350px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  align-items: center;
+  line-height: 3pc;
+}
+
+h2{
+  color: rgba(255, 255, 255, 0.75);
+  padding-bottom: 2pc;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  line-height: 42px;
+}
+
+#score{
+  color: white;
+  padding-top: 10px;
+  font-weight: 800;
+  font-size: 64px;
+}
+
+#total{
+  color: rgba(255, 255, 255, 0.6);
+  padding-top: 9px;
+}
+
+#grade{
+  font-size: 33px;
+  font-weight: 100px;
+  color: white;
+}
+
+#performance{
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  padding: 0 100px;
+  line-height: 1.6;
+}
+
+.summary {
+  padding: 24px 20px;
+}
+
+.summary-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.row-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.row-right {
+  font-size: 14px;
+  color: #333;
+}
+
+.row-right strong {
+  font-weight: 800;
+}
+
+/* Row colors */
+.row-reaction { background: rgba(255, 87, 51, 0.1); }
+.row-reaction .row-left { color: #e8603a; }
+
+.row-memory { background: rgba(255, 176, 31, 0.1); }
+.row-memory .row-left { color: #d4930a; }
+
+.row-verbal { background: rgba(0, 189, 126, 0.1); }
+.row-verbal .row-left { color: #2eaa6e; }
+
+.row-visual { background: rgba(49, 111, 219, 0.1); }
+.row-visual .row-left { color: #4a6fdb; }
